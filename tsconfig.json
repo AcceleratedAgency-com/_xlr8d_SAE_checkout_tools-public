@@ -1,13 +1,16 @@
 {
   "compilerOptions": {
     "jsx": "react-jsx",
-    "lib": [
-      "ES2015",
-      "DOM"
-    ]
+    "jsxImportSource": "preact",
+    "target": "ES2020",
+    "checkJs": true,
+    "allowJs": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "noEmit": true,
+    "skipLibCheck": true
   },
   "include": [
-    "./ui",
     "./handlers"
   ]
 }
