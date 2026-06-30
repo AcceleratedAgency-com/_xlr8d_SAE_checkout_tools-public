@@ -1,4 +1,3 @@
-import type { Api as Shopify } from "@shopify/ui-extensions/purchase.checkout.block.render";
 import type { IErrorCollector } from "./errorCollector";
 
 interface IExperimentGenericConfig {
@@ -15,7 +14,7 @@ function uuidv4(): string {return (`${1e7}-${1e3}-${4e3}-${8e3}-${1e11}`).replac
 async function checkExperiment<T>(
   uuid:string,
   experiment_id:string,
-  analytics:Shopify["analytics"],
+  analytics:any,
   errorCollector:IErrorCollector,
   deployConfig:T
   ):Promise<T|undefined> {
